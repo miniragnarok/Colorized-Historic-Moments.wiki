@@ -1,5 +1,7 @@
 # Known Textures
 
+The following are all the distinct textures located within the MomentIllustrations table in the database. More are located somewhere yet to be determined.
+
 * Moment_UniqueUnit_Cree.dds
 * Moment_UniqueUnit_Netherlands.dds
 * Moment_UniqueUnit_Georgia.dds
