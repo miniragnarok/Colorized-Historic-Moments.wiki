@@ -11,10 +11,10 @@
 1. Add an action and make sure the Type is _UpdateDatabase_.
 1. Add your newly created .sql file to the new action.
 1. Right-click your project and select _Build_
-1. Your mod will be installed in your documents folder. e.g. C:\Documents\my games\Sid Meier's Civilization VI\Mods\YourModName .
+1. Your mod will be installed in your documents folder. e.g. `C:\Documents\my games\Sid Meier's Civilization VI\Mods\YourModName` .
 1. Open the .modinfo file in a text editor and verify the following.
-1. Inside <Properties>, create this line: <CompatibleVersions>1.2,2.0</CompatibleVersions>
-1. Inside <UpdateDatabase>, create this: <Properties><LoadOrder>100</LoadOrder></Properties>
+1. Inside `<Properties>`, create this line: `<CompatibleVersions>1.2,2.0</CompatibleVersions>`
+1. Inside `<UpdateDatabase>`, create this: `<Properties><LoadOrder>100</LoadOrder></Properties>`
 
 ## Matching Instructions
 
