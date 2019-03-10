@@ -3,7 +3,7 @@
 ## Setup Instructions
 
 1. Your mod will be installed in your documents folder. e.g. `C:\Documents\my games\Sid Meier's Civilization VI\Mods\` .
-1. Copy and paste the _LocateTextures_ folder from github to your mods folder.
+1. Copy and paste the _LocateTextures_ folder from [github](https://github.com/miniragnarok/Colorized-Historic-Moments/tree/master/ColorizedHistoricMoments) to your mods folder. 
 
 ## Matching Instructions
 
